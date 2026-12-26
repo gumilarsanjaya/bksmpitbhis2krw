@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Platform Digital Bimbingan dan Konseling SMPIT Buahati Islamic School 2 Karawang">
+  <title>BK Digital | SMPIT BHIS 2 Karawang</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8fc;
+      color: #233247;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #123b62;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .brand {
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    .brand span {
+      color: #8de0c0;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #8de0c0;
+    }
+
+    .hero {
+      padding: 75px 7%;
+      background: linear-gradient(120deg, #123b62, #176b70);
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .hero small {
+      color: #a5ead0;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.2;
+      margin: 18px 0;
+    }
+
+    .hero p {
+      color: #e1edf4;
+      max-width: 600px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      background: #8de0c0;
+      color: #123b62;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 55px 7%;
+    }
+
+    .section-title {
+      margin-bottom: 25px;
+    }
+
+    .section-title h2 {
+      color: #123b62;
+      font-size: 27px;
+    }
+
+    .section-title p {
+      color: #718096;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 13px;
+      border: 1px solid #e5ebf2;
+      box-shadow: 0 5px 18px rgba(20, 50, 80, 0.05);
+    }
+
+    .card .icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: #123b62;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #718096;
+      font-size: 14px;
+    }
+
+    .questionnaire {
+      border-left: 4px solid #299b83;
+    }
+
+    .questionnaire a {
+      display: inline-block;
+      margin-top: 15px;
+      color: #167c70;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .info {
+      background: #eaf3f6;
+      border-radius: 15px;
+      padding: 30px;
+    }
+
+    footer {
+      background: #123b62;
+      color: white;
+      text-align: center;
+      padding: 28px 7%;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        gap: 13px;
+      }
+
+      .hero {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">BK <span>DIGITAL</span></div>
+
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#kuesioner">Kuesioner</a>
+      <a href="#tentang">Tentang BK</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="beranda">
+      <div class="hero-content">
+        <small>BIMBINGAN DAN KONSELING DIGITAL</small>
+        <h1>Mengenal Diri,<br>Mengembangkan Potensi,<br>Meraih Masa Depan.</h1>
+        <p>
+          Selamat datang di layanan digital Bimbingan dan Konseling
+          SMPIT Buahati Islamic School 2 Karawang.
+          Mari mengenal diri, memahami potensi, dan tumbuh menjadi
+          pribadi yang lebih baik.
+        </p>
+        <a href="#kuesioner" class="btn">Jelajahi Kuesioner</a>
+      </div>
+    </div>
+
+    <section id="layanan">
+      <div class="section-title">
+        <h2>Layanan BK</h2>
+        <p>Ruang pengembangan diri dan pendampingan peserta didik.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🧠</div>
+          <h3>Asesmen Diri</h3>
+          <p>Mengenali karakter, potensi, minat, dan kebutuhan pribadi.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">📚</div>
+          <h3>Bimbingan Belajar</h3>
+          <p>Mengembangkan motivasi, kebiasaan, dan strategi belajar.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🤝</div>
+          <h3>Bimbingan Sosial</h3>
+          <p>Membangun komunikasi, empati, dan hubungan yang sehat.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🌱</div>
+          <h3>Pengembangan Karier</h3>
+          <p>Mengenali cita-cita, minat, dan perencanaan masa depan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kuesioner">
+      <div class="section-title">
+        <h2>Pusat Kuesioner</h2>
+        <p>Pilih asesmen untuk mengenal diri dan kebutuhan pengembanganmu.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card questionnaire">
+          <div class="icon">📝</div>
+          <h3>Identifikasi Kebutuhan Siswa</h3>
+          <p>Pemetaan kebutuhan pribadi, sosial, belajar, dan karier.</p>
+          <a href="#" onclick="demo(event)">Segera Hadir →</a>
+        </div>
+
+        <div class="card questionnaire">
+          <div class="icon">🎯</div>
+          <h3>Motivasi Belajar</h3>
+          <p>Mengenali dorongan dan faktor yang memengaruhi belajar.</p>
+          <a href="#" onclick="demo(event)">Segera Hadir →</a>
+        </div>
+
+        <div class="card questionnaire">
+          <div class="icon">💡</div>
+          <h3>Mengenal Potensi Diri</h3>
+          <p>Mengeksplorasi minat, kekuatan, dan potensi pribadi.</p>
+          <a href="#" onclick="demo(event)">Segera Hadir →</a>
+        </div>
+
+        <div class="card questionnaire">
+          <div class="icon">❤️</div>
+          <h3>Sosial Emosional</h3>
+          <p>Mengenali emosi dan kemampuan membangun hubungan sosial.</p>
+          <a href="#" onclick="demo(event)">Segera Hadir →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <div class="info">
+        <div class="section-title">
+          <h2>Tentang Layanan BK</h2>
+        </div>
+        <p>
+          Bimbingan dan Konseling merupakan bagian dari upaya
+          pendidikan untuk membantu peserta didik memahami dirinya,
+          mengembangkan potensi, mengatasi hambatan, serta mencapai
+          perkembangan yang optimal.
+        </p>
+        <br>
+        <p>
+          <strong>SMPIT Buahati Islamic School 2 Karawang</strong>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>BK Digital | SMPIT Buahati Islamic School 2 Karawang</p>
+    <p>Mengenal Diri • Mengembangkan Potensi • Meraih Masa Depan</p>
+  </footer>
+
+  <script>
+    function demo(event) {
+      event.preventDefault();
+      alert("Fitur kuesioner sedang dalam tahap pengembangan.");
+    }
+  </script>
+
+</body>
+</html>
