@@ -307,11 +307,25 @@
   </footer>
 
   <script>
-    function demo(event) {
-      event.preventDefault();
-      alert("Fitur kuesioner sedang dalam tahap pengembangan.");
-    }
-  </script>
+  // Koneksi ke database Supabase
+  const SUPABASE_URL = "https://egkuorgdfphlnwmawkji.supabase.co";
+
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Fq34Cpm9tjD7hpuVMKFtUw_QHu2hhb_";
+
+  const { createClient } = supabase;
+
+  const supabaseClient = createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+
+  console.log("Supabase berhasil diinisialisasi.");
+
+  function demo(event) {
+    event.preventDefault();
+    alert("Fitur ini sedang dalam tahap pengembangan.");
+  }
+</script>
 
 </body>
 </html>
